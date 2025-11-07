@@ -1,0 +1,10 @@
+<nb-card>
+      <nb-card-header>User Details</nb-card-header>
+      <nb-card-body>
+        <nb-user [name]="user.name" [title]="user.role" [picture]="user.avatar"></nb-user>
+     
+      </nb-card-body>
+      <nb-card-footer>
+        <button nbButton style="background-color: greenyellow;" (click)="dismiss()">Close</button>
+      </nb-card-footer>
+</nb-card>

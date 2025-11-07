@@ -1,0 +1,43 @@
+/* Ensure header content aligns nicely */
+nb-layout-header {
+  display: flex;
+  align-items: center; /* vertical alignment */
+  justify-content: space-between; /* full width spacing */
+  /* stay on top if sidebar overlays */
+}
+
+/* Optional: style the inner container */
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.stats-section {
+  display: flex;
+  align-items:center; /* aligns cards and button at top */
+  gap: 1rem;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+.stats-cards {
+  display: flex;
+  gap: 1rem;
+  flex: 1; /* take available space */
+}
+
+.stats-cards nb-card {
+  width: 120px;    /* fixed square width */
+  height: 120px;   /* fixed square height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.refresh-btn {
+  height: 40px;
+  align-self: center; 
+}

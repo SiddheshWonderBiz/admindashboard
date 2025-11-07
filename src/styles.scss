@@ -1,1 +1,14 @@
-/* You can add global styles to this file, and also import other style files */
+/* Your global styles here */
+$primecolor : greenyellow;
+body {
+  font-family: Roboto, sans-serif;
+}
+.nb-theme-default nb-layout-header nav{
+        box-shadow: none !important;
+}
+.nb-theme-default nb-card.accent-info{
+  border-top-color: $primecolor !important;
+}
+.nb-theme-dark nb-card.accent-info {
+    border-top-color: $primecolor !important;
+}
